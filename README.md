@@ -18,6 +18,6 @@ A lightweight, automated installer for essential cybersecurity and bug bounty to
 ```bash
 git clone https://github.com/redshark2822-star/Shadowxtoolkit.git
 cd Shadowxtoolkit
-chmod +x install.sh
-./install.sh
+chmod +x Install.sh
+./Install.sh
 
